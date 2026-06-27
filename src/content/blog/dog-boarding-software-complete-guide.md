@@ -112,7 +112,7 @@ Getting paid efficiently:
 | **PetLinx** | From $29/mo | Yes | Full | Basic | Yes | Web |
 | **ProPet** | From $50/mo | Yes | Full | Yes | Yes | Yes |
 | **Kennel Booker** | From GBP 35/mo | Yes | Full | Basic | Yes | Yes |
-| **Kennel Connection** | From $65/mo | Demo | Full | Yes | Yes | Limited | See how [Dog Daycare Software](/dog-daycare-software/) can help. Learn more about [Kennel Software](/kennel-software/). Check out [Pet Grooming Software](/pet-grooming-software/). Check out [Pet Sitting Software](/pet-sitting-software/).
+| **Kennel Connection** | From $65/mo | Demo | Full | Yes | Yes | Limited | See how [Dog Daycare Software](/dog-daycare-software/) can help. Learn more about [Kennel Software](/kennel-software/).
 
 *Pricing verified January 2026. Confirm current rates with vendors.*
 

@@ -7,7 +7,7 @@ tags: ["Safety", "Business Operations"]
 author: "PetCare Team"
 ---
 
-Emergencies test the strength of your operations, training, and communication. Whether you manage a boarding kennel or a busy urban daycare, a robust emergency plan protects dogs, staff, and your reputation.
+Emergencies test the strength of your operations, training, and communication. Whether you manage a [boarding kennel](/kennel-software/) or a busy urban daycare, a robust emergency plan protects dogs, staff, and your reputation — and having every dog's emergency contacts, vaccination records, and medical notes in your [kennel software](/kennel-software/) means critical information is accessible in seconds, not buried in paper files.
 
 ## Why Emergency Preparedness Matters
 
@@ -143,6 +143,8 @@ State the situation, actions taken, the dog's status, whether pickup is needed, 
 
 Preparedness is a daily practice—part facility design, part staff training, and part clear communication. Start with a risk register, write role-based checklists, stock supplies, and drill quarterly. A practised plan protects pets and people—and earns lasting parent trust.
 
----
+## Related Articles
 
-*Related reading: [Dog Health & Safety Protocols](/blog/dog-health-safety-protocols), [Staff Training for Pet Boarding](/blog/staff-training-pet-boarding), [How to Start a Kennel Business](/blog/how-to-start-kennel-business)*
+- [Kennel Software: Features, Pricing & Reviews](/kennel-software/)
+- [Staff Training for Pet Boarding](/blog/staff-training-pet-boarding/)
+- [How to Start a Kennel Business](/blog/how-to-start-kennel-business/)

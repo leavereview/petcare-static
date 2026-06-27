@@ -13,8 +13,6 @@ const PILLAR_KEYWORDS: Record<string, string> = {
   'dog daycare software': '/dog-daycare-software/',
   'daycare software': '/dog-daycare-software/',
   'dog boarding software': '/pet-boarding-software/',
-  'pet grooming software': '/pet-grooming-software/',
-  'grooming software': '/pet-grooming-software/',
   'cattery software': '/cattery-software/',
   'cattery management': '/cattery-software/',
 
@@ -93,7 +91,6 @@ export function getRelatedPages(content: string, currentPath: string, limit: num
     '/pet-boarding-software/': 'Pet Boarding Software',
     '/kennel-software/': 'Kennel Management Software',
     '/dog-daycare-software/': 'Dog Daycare Software',
-    '/pet-grooming-software/': 'Pet Grooming Software',
     '/cattery-software/': 'Cattery Software',
     '/pricing/': 'Pricing',
     '/about/': 'About Us',
