@@ -132,7 +132,7 @@ If you're running multiple locations, start with Gingr. If you're combining dayc
 
 [Start a free trial of petcare.software](/contact/) and see the difference flat-rate pricing makes at your booking volume.
 
-For a complete feature guide before you decide, read our [dog daycare software overview](/dog-daycare-software/).
+If budget is the deciding factor rather than features, it's worth understanding what the no-cost options actually cover first — our guide to [free dog daycare software](/blog/dog-daycare-software-free/) walks through where the free tiers stop being enough. For a complete feature guide before you decide, read our [dog daycare software overview](/dog-daycare-software/).
 
 ## Frequently Asked Questions
 

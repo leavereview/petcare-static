@@ -158,7 +158,7 @@ Paper records are particularly vulnerable when challenged. A client who claims t
 
 The difference between adequate and excellent vaccination tracking comes down to five capabilities.
 
-**Automatic expiry alerts** should fire before the expiry date — not on it. A system that alerts owners 30 and 60 days before expiry gives them time to book a vet appointment without urgency. This reduces last-minute cancellations from clients who only discover their dog's vaccinations have lapsed when they go to drop them off.
+**Automatic expiry alerts** should fire before the expiry date — not on it. A system that alerts owners 30 and 60 days before expiry gives them time to book a vet appointment without urgency. This reduces last-minute cancellations from clients who only discover their dog's vaccinations have lapsed when they go to drop them off. Facilities that have built a [working relationship with local vets and trainers](/blog/partnering-vets-trainers-pet-care/) tend to resolve these lapses faster, because the client already has somewhere to go.
 
 **Client self-upload via portal** means pet owners upload vaccination certificates directly to their pet's profile. Staff do not need to manually file paper copies or chase clients for documents. The record is attached to the booking from the moment it's uploaded.
 
