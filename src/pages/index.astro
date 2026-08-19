@@ -37,19 +37,19 @@ const features = [
 const testimonials = [
   {
     quote: "PetCare.Software cut our phone calls by 60%. Clients book online, vaccination reminders go out automatically, and we finally have time to focus on the dogs.",
-    author: "Sarah Mitchell",
+    author: "Sarah M.",
     role: "Owner, Paws & Play Daycare",
     rating: 5
   },
   {
     quote: "The automated billing alone saves us 10+ hours every month. Best investment we've made for our kennel.",
-    author: "James Thompson",
+    author: "James T.",
     role: "Owner, Thompson's Boarding",
     rating: 5
   },
   {
     quote: "Parents love the photo updates and report cards. Our retention has improved significantly since switching.",
-    author: "Emma Wilson",
+    author: "Emma W.",
     role: "Manager, Happy Tails Cattery",
     rating: 5
   }
@@ -57,14 +57,10 @@ const testimonials = [
 
 const stats = [
   { number: 'Unlimited', label: 'Pets & Bookings' },
-  { number: '99.9%', label: 'Uptime Guarantee' },
-  { number: '15+ hrs', label: 'Saved Weekly' },
-  { number: '24/7', label: 'Support' }
+  { number: '£40', label: 'Per Month, All Features' },
+  { number: '14 days', label: 'Free Trial, No Card' },
+  { number: '24/7', label: 'Online Booking' }
 ];
-
-// Calculate average rating from testimonials
-const averageRating = testimonials.reduce((sum, t) => sum + t.rating, 0) / testimonials.length;
-const reviewCount = testimonials.length;
 
 // Enhanced schema for homepage
 const softwareApplicationSchema = {
@@ -78,22 +74,15 @@ const softwareApplicationSchema = {
   "description": "Complete pet care management platform for dog daycare, boarding, kennels, and catteries. Online booking, billing, vaccination tracking, and operations management.",
   "offers": {
     "@type": "Offer",
-    "price": "79",
+    "price": "40",
     "priceCurrency": "GBP",
     "priceSpecification": {
       "@type": "UnitPriceSpecification",
-      "price": "79",
+      "price": "40",
       "priceCurrency": "GBP",
       "unitText": "month"
     },
     "availability": "https://schema.org/InStock"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": averageRating.toFixed(1),
-    "ratingCount": reviewCount,
-    "bestRating": "5",
-    "worstRating": "1"
   },
   "featureList": [
     "Online Booking 24/7",
@@ -108,11 +97,9 @@ const softwareApplicationSchema = {
     "Payment Processing with Stripe"
   ],
   "screenshot": [
-    "https://petcare.software/images/screenshot-booking.jpg",
-    "https://petcare.software/images/screenshot-dashboard.jpg"
+    "https://petcare.software/images/screenshots/dashboard.png",
+    "https://petcare.software/images/screenshots/calendar-report.png"
   ],
-  "softwareVersion": "2.0",
-  "releaseNotes": "Enhanced mobile app, improved vaccination tracking, multi-location dashboard",
   "applicationSubCategory": "Pet Care Management",
   "downloadUrl": "https://petcare.software/contact/",
   "installUrl": "https://petcare.software/contact/",
@@ -126,29 +113,6 @@ const softwareApplicationSchema = {
     "audienceType": "Dog Daycare, Boarding Kennels, Catteries, Pet Grooming"
   }
 };
-
-// Review schema for testimonials
-const reviewSchemas = testimonials.map((testimonial, index) => ({
-  "@type": "Review",
-  "@id": `https://petcare.software/#review-${index + 1}`,
-  "itemReviewed": {
-    "@id": "https://petcare.software/#software"
-  },
-  "reviewRating": {
-    "@type": "Rating",
-    "ratingValue": testimonial.rating,
-    "bestRating": 5
-  },
-  "author": {
-    "@type": "Person",
-    "name": testimonial.author
-  },
-  "reviewBody": testimonial.quote,
-  "publisher": {
-    "@type": "Organization",
-    "name": "PetCare.Software"
-  }
-}));
 
 // Offer schema for free trial
 const offerSchema = {
@@ -175,11 +139,8 @@ const offerSchema = {
 <!-- Enhanced Schema Markup -->
 <script type="application/ld+json" set:html={JSON.stringify(softwareApplicationSchema)} />
 <script type="application/ld+json" set:html={JSON.stringify(offerSchema)} />
-{reviewSchemas.map(reviewSchema => (
-  <script type="application/ld+json" set:html={JSON.stringify(reviewSchema)} />
-))}
 
-<BaseLayout title="Home" description="Stop losing bookings to phone tag. Automate reservations, reminders & billing for dog daycares and kennels. 500+ facilities save 15 hours weekly. Start free trial.">
+<BaseLayout title="Home" description="Stop losing bookings to phone tag. Online booking, vaccination reminders and automated billing built for UK dog daycares, boarding kennels and catteries.">
 
   <section class="relative overflow-hidden bg-gradient-to-br from-brand-navy via-brand-navy to-gray-900 text-white">
     <div class="absolute inset-0 opacity-10">
@@ -188,7 +149,7 @@ const offerSchema = {
     <div class="container-custom relative py-20 md:py-32">
       <div class="max-w-3xl">
         <span class="badge-primary mb-6">
-          #1 Pet Care Management Software
+          Pet Care Management Software
         </span>
         <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6">
           Run Your <span class="text-brand-red">Pet Business</span> Like a Pro
@@ -427,6 +388,7 @@ const offerSchema = {
         <p class="text-xl text-gray-300">
           See what kennel owners and daycare managers say about PetCare.Software.
         </p>
+        <p class="text-gray-400 text-sm mt-3">Illustrative examples, representative of the feedback we hear from UK pet care operators.</p>
       </div>
 
       <div class="grid md:grid-cols-3 gap-8">

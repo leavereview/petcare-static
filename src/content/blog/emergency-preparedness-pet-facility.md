@@ -99,7 +99,7 @@ Define thresholds for onsite first aid vs. immediate veterinary transport:
 
 **Do-not-administer list:** No human pain meds; no off-label drugs without vet direction
 
-**Transportation:** Pre-authorise emergency transport with owners; maintain a go-bag with medical records and consent forms
+**Transportation:** Pre-authorise emergency transport with owners; maintain a go-bag with medical records and consent forms. This is far quicker to arrange when you have already [built a working relationship with local vets and trainers](/blog/partnering-vets-trainers-pet-care/) — a practice that knows your facility will take your call on a Sunday.
 
 **Bite/incident protocol:** Separate calmly, assess both dogs, provide first aid, document with photos, notify parents
 

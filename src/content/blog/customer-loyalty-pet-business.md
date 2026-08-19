@@ -134,7 +134,7 @@ Track these metrics monthly:
 
 ## Beyond Points: Building Emotional Loyalty
 
-Programs drive transactions, but emotional loyalty drives advocacy:
+Programs drive transactions, but emotional loyalty drives advocacy. Dated community moments give you a natural reason to reach out without a discount attached — [International Dog Day marketing](/blog/international-dog-day-marketing/) is the obvious one for pet businesses, and it works precisely because it isn't a sales message. The everyday habits matter just as much:
 
 - **Remember pet names and preferences**
 - **Celebrate birthdays** with a small treat or photo

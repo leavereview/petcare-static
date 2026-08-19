@@ -117,7 +117,7 @@ The software pays for itself many times over.
 - You genuinely prefer paper systems and have time capacity
 - Your client base actively resists technology
 
-These situations are increasingly rare in the commercial boarding market.
+These situations are increasingly rare in the commercial boarding market. If cost is the sticking point rather than the fit, look at what the no-cost tiers actually cover before ruling software out entirely — our guide to [free dog boarding software](/blog/free-dog-boarding-software/) sets out where those options stop being enough.
 
 ## What to Look for in Boarding Software
 

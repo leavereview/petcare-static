@@ -73,7 +73,7 @@ That's 8–13 hours of admin per week — time you're not spending with dogs, gr
 
 **No-show rates without automated reminders:**
 
-Facilities without automated booking reminders typically see no-show rates of 15–25%. At £25/day per dog, three no-shows per week costs £75 in lost revenue — roughly £3,600 per year. A software subscription at £79/month costs £948 per year. The maths makes itself.
+Facilities without automated booking reminders typically see no-show rates of 15–25%. At £25/day per dog, three no-shows per week costs £75 in lost revenue — roughly £3,600 per year. A software subscription at £40/month costs £480 per year. The maths makes itself.
 
 **At scale, spreadsheets break:**
 
@@ -105,7 +105,7 @@ The tipping point is usually one of the following:
 
 petcare.software was built specifically for kennels, daycares, and catteries by the team behind RevelationPets.com — a platform that served thousands of facilities for seven years before being acquired in 2022.
 
-Pricing starts from £79/month for a complete solution: online booking, automated reminders, vaccination tracking, report cards, payment processing, and full customer support. There's no per-booking fee and no hidden costs.
+Pricing starts from £40/month for a complete solution: online booking, automated reminders, vaccination tracking, report cards, payment processing, and full customer support. There's no per-booking fee and no hidden costs.
 
 For a facility booking 15 dogs per day at £25/session, that's £375/day in revenue. The software subscription represents 0.6% of weekly revenue while saving 8–12 hours of admin time.
 
@@ -119,7 +119,7 @@ No purpose-built dog daycare software is permanently free. Free options include 
 
 ### What does petcare.software cost?
 
-petcare.software starts from £79/month with a 14-day free trial. There are no per-booking fees. Full pricing details are on the [pricing page](/pricing/).
+petcare.software starts from £40/month with a 14-day free trial. There are no per-booking fees. Full pricing details are on the [pricing page](/pricing/).
 
 ### Can I use spreadsheets to manage dog daycare?
 
@@ -151,7 +151,7 @@ Yes — petcare.software offers a 14-day free trial with full access and no cred
       "name": "What does petcare.software cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "petcare.software starts from £79/month with a 14-day free trial. There are no per-booking fees."
+        "text": "petcare.software starts from £40/month with a 14-day free trial. There are no per-booking fees."
       }
     },
     {
