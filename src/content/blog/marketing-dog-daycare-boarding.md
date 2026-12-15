@@ -112,11 +112,12 @@ Timing promotions to match how pet owners think about their dogs throughout the 
 | March/April | Easter Holiday Boarding | Book-early campaign; Easter fills fast for boarding facilities |
 | July/August | Summer Holiday Peak | Waiting list sign-up; build urgency around limited availability |
 | August Bank Holiday | Last-Minute Boarding | Short-notice promotion for clients whose plans change |
+| 26 August | International Dog Day | Community-focused awareness campaign; earns local reach without discounting |
 | October | Pre-Christmas Awareness | Remind past clients to book Christmas early before capacity fills |
 | November | Gift Vouchers | Promote daycare/boarding gift vouchers for Christmas presents |
 | December | Christmas Fully Booked | Waiting list for late bookers; promote January availability |
 
-Seasonal campaigns work best when planned at least six weeks in advance. Schedule social posts, email sends, and any paid advertising together so messaging is consistent across channels.
+Seasonal campaigns work best when planned at least six weeks in advance. Schedule social posts, email sends, and any paid advertising together so messaging is consistent across channels. The August date is the easiest one to run cheaply — see our [International Dog Day marketing ideas](/blog/international-dog-day-marketing/) for promotions and community events that drive bookings without cutting your rates.
 
 Don't rely on a single channel for seasonal promotions. A campaign that combines an email to existing clients, a social post, and a Google Business Profile update reaches people at different touchpoints and generates significantly more bookings than a single post alone. Build a simple content calendar at the start of each quarter and block time to create the assets in advance — a few hours of preparation prevents the last-minute scramble that leads to inconsistent or missed campaigns.
 

@@ -197,7 +197,7 @@ Once your foundation is in place, you can focus on delighting customers—and th
 
 ## Financial Projections: A Simple First-Year Model
 
-Before you build a complex spreadsheet, a back-of-envelope model reveals whether your facility is viable at your target scale. Take a small UK operation: 10 dogs per night on average, charged at £25/night, running 5 nights per week. That's £1,250/week, or roughly £65,000/year in gross boarding revenue.
+Before you build a complex spreadsheet, a back-of-envelope model reveals whether your facility is viable at your target scale. Once you're trading, the same numbers need reviewing monthly rather than annually — our guide to [financial management for pet care businesses](/blog/financial-management-pet-business/) covers the metrics worth tracking after launch. Take a small UK operation: 10 dogs per night on average, charged at £25/night, running 5 nights per week. That's £1,250/week, or roughly £65,000/year in gross boarding revenue.
 
 Now subtract realistic annual costs for a small owner-operated facility:
 

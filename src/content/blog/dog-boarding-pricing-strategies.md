@@ -199,7 +199,7 @@ Enforce this consistently. Exceptions undermine the policy and encourage future 
 
 ## Common Pricing Mistakes
 
-**Undercharging:** The most common mistake among new operators. Covering costs isn't a strategy — you need margin for equipment replacement, staff development, and unexpected expenses.
+**Undercharging:** The most common mistake among new operators. Covering costs isn't a strategy — you need margin for equipment replacement, staff development, and unexpected expenses. If you're not sure what margin your rates are actually producing, work through [financial management for pet care businesses](/blog/financial-management-pet-business/) first — pricing decisions made without a cost base behind them are guesswork.
 
 **Ignoring occupancy impact:** High occupancy at very low prices produces less profit than moderate occupancy at appropriate rates. Calculate RevPAR, not just occupancy percentage.
 

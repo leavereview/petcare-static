@@ -137,7 +137,7 @@ DoggieDashboard has built a loyal following among independent daycare owners who
 
 ## How to Choose the Right Dog Daycare Software
 
-The right platform depends more on your current size and growth plans than on individual features. Here's a practical framework:
+The right platform depends more on your current size and growth plans than on individual features — and on where the category is heading, since you'll likely live with this choice for years. Our overview of [pet care technology trends](/blog/pet-care-technology-trends/) covers which capabilities are becoming standard and which are still marketing. Here's a practical framework:
 
 **Under 10 dogs/day:** Simplicity is everything. You need online booking, vaccination tracking, and automated reminders. You do not need enterprise reporting, multi-location management, or complex staff scheduling. Prioritise ease of setup and ease of daily use. Start free trials with PetCare.Software or Time To Pet.
 
